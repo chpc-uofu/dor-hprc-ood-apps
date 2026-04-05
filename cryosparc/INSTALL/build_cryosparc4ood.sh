@@ -160,6 +160,7 @@ From: nvidia/cuda:11.8.0-devel-ubuntu22.04
   apt-get update
   apt-get upgrade -y
   ln -snf /usr/share/zoneinfo/$TZ /etc/localtime && echo $TZ > /etc/timezone
+  DEBIAN_FRONTEND=noninteractive apt-get install -y keyboard-configuration
   apt-get install -y --no-install-recommends tzdata locales language-pack-en gnupg2 openssh-server openssh-client ssh-askpass lbzip2 zip
   apt-get install -y software-properties-common wget curl less jq iputils-ping
 

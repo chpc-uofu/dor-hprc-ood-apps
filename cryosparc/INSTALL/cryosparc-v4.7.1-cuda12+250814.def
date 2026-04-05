@@ -1,0 +1,8 @@
+Bootstrap: localimage
+From: cryosparc-v4.7.1-cuda12+250814.sif
+
+
+%post
+ apt-get install -y nginx libnginx-mod-http-subs-filter
+ systemctl disable nginx
+
